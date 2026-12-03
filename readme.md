@@ -1,165 +1,218 @@
+<!-- ============================================================ -->
+<!--  Matheus Silva · DevOps & Cloud Engineer                     -->
+<!--  Layout em coluna única: renderiza bem em desktop, tablet e  -->
+<!--  celular (todas as imagens usam largura relativa).           -->
+<!-- ============================================================ -->
+
 <div align="center">
 
-<img src="./banner%20(1).jpeg" width="100%" alt="Matheus Silva banner"/>
+<img src="./banner%20(1).jpeg" width="100%" alt="Matheus Silva — DevOps & Cloud Engineer"/>
 
-<br><br>
-
-# 👋 Olá, eu sou Matheus Silva
-
-### Desenvolvedor Full Stack • Android • Backend • Cloud
-
-<p>
-  Construo aplicações reais, APIs, automações e projetos mobile.<br>
-  Atualmente focado em <b>Kotlin, Java, JavaScript, TypeScript, Node.js, Firebase e Cloud</b>.
-</p>
-
-<br>
+<br/>
 
 <a href="https://github.com/matheussilvacydevs">
-  <img src="https://img.shields.io/badge/GitHub-matheussilvacydevs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=3CAAFE&center=true&vCenter=true&width=640&lines=DevOps+%26+Cloud+Engineer;CI%2FCD+%C2%B7+Containers+%C2%B7+Kubernetes;Linux+%C2%B7+Automation+%C2%B7+Infrastructure;AWS+%C2%B7+Azure+%C2%B7+Google+Cloud;Full+Stack+%C2%B7+Android+%C2%B7+Backend" width="100%" alt="DevOps & Cloud Engineer · CI/CD · Containers · Kubernetes · Linux · Cloud"/>
 </a>
-<a href="https://www.linkedin.com/in/devstudding/">
-  <img src="https://img.shields.io/badge/LinkedIn-DevStudding-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:matheussilva706@hotmail.com">
-  <img src="https://img.shields.io/badge/Outlook-Contato-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook"/>
-</a>
-<a href="https://api.whatsapp.com/send?phone=5592993079490">
-  <img src="https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
+  <a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://github.com/matheussilvacydevs/SocietyBots"><img src="https://img.shields.io/badge/Society%20Bots-8B2CFF?style=for-the-badge&logo=github&logoColor=white" alt="Society Bots"/></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/foco-DevOps%20%C2%B7%20Cloud%20%C2%B7%20SRE-3CAAFE?style=flat-square" alt="Foco: DevOps, Cloud, SRE"/>
+  <img src="https://img.shields.io/badge/status-aberto%20a%20oportunidades-2EA043?style=flat-square" alt="Aberto a oportunidades"/>
+  <img src="https://komarev.com/ghpvc/?username=matheussilvacydevs&label=visitas&color=8B2CFF&style=flat-square" alt="Visitas ao perfil"/>
+</p>
 
 </div>
 
 ---
 
-## 🧠 Sobre mim
+## ☁️ Sobre mim
 
-Sou desenvolvedor focado em aprender construindo.
+Engenheiro **DevOps & Cloud** com base sólida em desenvolvimento **Full Stack**. Meu foco é o caminho entre o código e a produção: pipelines de CI/CD, containers, orquestração, infraestrutura em Linux e operação de serviços na Cloud.
 
-Gosto principalmente de trabalhar com:
+Por vir do desenvolvimento (Android, backend e web), entendo o software que estou entregando — e isso me ajuda a automatizar, padronizar e manter sistemas **confiáveis, observáveis e seguros**.
 
-- 📱 aplicações Android;
-- 🌐 aplicações web;
-- ⚙️ APIs e backends;
-- ☁️ infraestrutura e Cloud;
-- 🤖 automações e bots;
-- 🔐 autenticação e integração de serviços;
-- 🧩 projetos completos, do frontend ao servidor.
-
-Meu objetivo é continuar evoluindo profissionalmente, construir um portfólio cada vez mais forte e transformar ideias em produtos funcionais.
+```yaml
+apiVersion: engineer/v1
+kind: DevOpsEngineer
+metadata:
+  name: matheus-silva
+  labels:
+    role: devops-cloud-engineer
+    background: full-stack
+spec:
+  platforms:  [Linux, Docker, Kubernetes]
+  cloud:      [AWS, Azure, GCP, Firebase]
+  ci_cd:      [GitHub Actions, Jenkins]
+  languages:  [Bash, Python, Kotlin, Java, TypeScript]
+  principles:
+    - automate-everything
+    - infrastructure-as-code
+    - observability-first
+    - security-by-default
+  motto: "Build. Learn. Improve. Repeat."
+```
 
 ---
 
-## 🚀 Tecnologias
+## 🧭 Áreas de atuação
 
-### 📱 Mobile
+| Área | O que eu faço |
+|---|---|
+| 🔁 **CI/CD** | Pipelines de build, teste e deploy com GitHub Actions e Jenkins |
+| 🐳 **Containers** | Imagens Docker enxutas, padronização de ambientes e deploy reproduzível |
+| ☸️ **Orquestração** | Deploy e operação de workloads em Kubernetes |
+| ☁️ **Cloud** | Serviços em AWS, Azure, GCP e Firebase |
+| 🐧 **Linux & Automação** | Administração de servidores Ubuntu/Debian, scripts em Bash e Python |
+| 📡 **Observabilidade** | Logs em tempo real, monitoramento e diagnóstico de serviços |
+| 🔐 **Segurança** | Autenticação, gestão de segredos e boas práticas de hardening |
+| 🧩 **Full Stack** | APIs Node.js, apps Android em Kotlin e frontends React/Next.js |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,firebase,gradle,flutter&theme=dark" alt="Mobile"/>
-</p>
+### 🔄 Como eu levo código até produção
 
-### 🌐 Frontend
+```mermaid
+flowchart LR
+    DEV([💻 Código]) --> GIT[📦 Git / GitHub]
+    GIT --> CI[🔁 CI<br/>GitHub Actions · Jenkins]
+    CI -->|build + testes| IMG[🐳 Imagem Docker]
+    IMG --> REG[(🗃️ Registry)]
+    REG --> CD[🚀 Deploy]
+    CD --> K8S[☸️ Kubernetes / Cloud<br/>AWS · Azure · GCP]
+    K8S --> OBS[📡 Logs & Monitoramento]
+    OBS -.feedback.-> DEV
+```
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark" alt="Frontend"/>
-</p>
+---
 
-### ⚙️ Backend
+## 🧰 Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mysql,mongodb,sqlite,redis&theme=dark" alt="Backend"/>
-</p>
+<div align="center">
 
-### ☁️ Cloud & DevOps
+**☁️ Cloud**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,kubernetes,jenkins,aws,azure,gcp&theme=dark" alt="Cloud e DevOps"/>
-</p>
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,cloudflare,vercel&theme=dark" alt="Cloud: AWS, Azure, Google Cloud, Firebase, Cloudflare, Vercel"/>
 
-### 🛠️ Ferramentas
+**🐳 Containers · CI/CD**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,bash,postman,vercel&theme=dark" alt="Ferramentas"/>
-</p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins,git,github&theme=dark" alt="DevOps: Docker, Kubernetes, GitHub Actions, Jenkins, Git, GitHub"/>
+
+**🐧 Sistemas · Scripting**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,python,nginx&theme=dark" alt="Sistemas: Linux, Ubuntu, Debian, Bash, Python, Nginx"/>
+
+**🗄️ Dados**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" alt="Dados: PostgreSQL, MySQL, MongoDB, Redis, SQLite"/>
+
+**🧩 Desenvolvimento**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts,js,react,nextjs,tailwind&theme=dark" alt="Desenvolvimento web: Node.js, Express, TypeScript, JavaScript, React, Next.js, Tailwind"/>
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,gradle,vscode,postman&theme=dark" alt="Mobile e ferramentas: Kotlin, Java, Android Studio, Flutter, Gradle, VS Code, Postman"/>
+
+</div>
+
+### 🗺️ Roadmap DevOps
+
+| Tema | Ferramentas | Status |
+|---|---|---|
+| Containers & orquestração | Docker · Kubernetes | 🟢 Em uso |
+| CI/CD | GitHub Actions · Jenkins | 🟢 Em uso |
+| Infraestrutura como código | Terraform · Ansible | 🟡 Estudando |
+| Observabilidade | Prometheus · Grafana | 🟡 Estudando |
+| GitOps | Argo CD · Helm | 🔵 Próximo passo |
+| Certificações Cloud | AWS · Azure | 🔵 Próximo passo |
 
 ---
 
 ## ⭐ Projeto em destaque
 
+<div align="center">
+
 ### 🤖 Society Bots
 
-O **Society Bots** é uma plataforma Android para criação, gerenciamento e operação de bots hospedados na Cloud.
+**Plataforma para criar, gerenciar e operar bots hospedados na Cloud, controlada por um app Android.**
 
-Entre os recursos do projeto estão:
+<a href="https://github.com/matheussilvacydevs/SocietyBots"><img src="https://img.shields.io/badge/Repositório-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
+<a href="https://github.com/matheussilvacydevs/SocietyBots/releases"><img src="https://img.shields.io/badge/Download%20APK-3CAAFE?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
 
-- gerenciamento de bots;
-- integração com WhatsApp;
-- QR Code e código de pareamento;
-- logs em tempo real;
-- Firebase Authentication;
-- persistência no Firestore;
-- integração com IA;
-- importação de projetos;
-- atualizações próprias do APK;
-- gerenciamento remoto pela Cloud.
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white" alt="Firestore"/>
+<img src="https://img.shields.io/badge/Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Baileys"/>
 
-<p>
-  <a href="https://github.com/matheussilvacydevs/SocietyBots">
-    <img src="https://img.shields.io/badge/Ver%20Society%20Bots-8B2CFF?style=for-the-badge&logo=github&logoColor=white" alt="Society Bots"/>
-  </a>
-  <a href="https://github.com/matheussilvacydevs/SocietyBots/releases">
-    <img src="https://img.shields.io/badge/Downloads-Releases-3CAAFE?style=for-the-badge&logo=github&logoColor=white" alt="Releases"/>
-  </a>
-</p>
+</div>
 
-**Stack principal do Society Bots**
+| Camada | Destaques |
+|---|---|
+| ☁️ **Cloud** | Bots hospedados e gerenciados remotamente pela Cloud |
+| 📡 **Operação** | Logs em tempo real direto no app |
+| 🔐 **Identidade** | Firebase Authentication |
+| 🗄️ **Dados** | Persistência no Cloud Firestore |
+| 💬 **Integrações** | WhatsApp via QR Code ou código de pareamento · IA |
+| 📦 **Entrega** | Releases versionadas, importação de projetos e auto-update do APK |
 
-`Kotlin` • `Jetpack Compose` • `Node.js` • `Firebase` • `Firestore` • `Baileys` • `ZXing`
+<details>
+<summary><b>🏗️ Arquitetura</b> (clique para expandir)</summary>
 
----
+<br/>
 
-## 📌 Outros interesses
-
-```text
-Android Development
-Backend Development
-APIs REST
-Cloud Infrastructure
-Linux
-DevOps
-Automation
-Bots
-Firebase
-Cybersecurity
-Hardware & IoT
+```mermaid
+flowchart LR
+    U([👤 Usuário]) --> A[📱 App Android<br/>Kotlin · Compose]
+    A -->|Auth| FA[🔐 Firebase Auth]
+    A -->|Dados| FS[(🗄️ Firestore)]
+    A -->|Controle e logs| C[☁️ Cloud<br/>Node.js]
+    C --> B[🤖 Bots]
+    B -->|Baileys| W[💬 WhatsApp]
+    B --> IA[🧠 IA]
+    C --> FS
 ```
 
+</details>
+
 ---
 
-## 📈 GitHub
+## 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matheussilvacydevs&theme=github_dark" width="100%" alt="GitHub profile summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matheussilvacydevs&theme=github_dark" width="100%" alt="Resumo do perfil"/>
 
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matheussilvacydevs&theme=github_dark" width="49%" alt="Estatísticas"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheussilvacydevs&theme=github_dark" width="49%" alt="Repositórios por linguagem"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheussilvacydevs&theme=github_dark" width="32%" alt="Repos por linguagem"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matheussilvacydevs&theme=github_dark" width="32%" alt="Commits por linguagem"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matheussilvacydevs&theme=github_dark" width="32%" alt="Estatísticas"/>
+<img src="https://streak-stats.demolab.com?user=matheussilvacydevs&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8B2CFF&fire=3CAAFE&currStreakLabel=3CAAFE&date_format=j%20M%5B%20Y%5D&locale=pt_BR" width="100%" alt="Sequência de contribuições"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=matheussilvacydevs&bg_color=0D1117&color=C9D1D9&line=3CAAFE&point=8B2CFF&area=true&area_color=8B2CFF&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições"/>
 
 </div>
 
 ---
 
-## 🎯 Atualmente
+## 🎯 Agora
 
-- 🔨 desenvolvendo e refinando projetos próprios;
-- 📱 aprofundando conhecimentos em Android e Kotlin;
-- ⚙️ evoluindo arquitetura backend e APIs;
-- ☁️ estudando infraestrutura, Cloud e automação;
-- 🧠 fortalecendo fundamentos de programação e engenharia de software;
-- 💼 construindo experiência para novas oportunidades profissionais.
+- ☸️ Aprofundando **Kubernetes** e deploy de aplicações em containers
+- 🔁 Construindo **pipelines de CI/CD** para meus próprios projetos
+- 🏗️ Estudando **Infraestrutura como Código** e **observabilidade**
+- ☁️ Evoluindo a infraestrutura Cloud do **Society Bots**
+- 💼 Aberto a oportunidades em **DevOps, Cloud e SRE**
+
+<details>
+<summary><b>📌 Outros interesses</b></summary>
+
+<br/>
+
+`Cloud Infrastructure` · `DevOps` · `SRE` · `Linux` · `Automation` · `Cybersecurity` · `APIs REST` · `Backend Development` · `Android Development` · `Bots` · `Hardware & IoT`
+
+</details>
 
 ---
 
@@ -167,25 +220,25 @@ Hardware & IoT
 
 <div align="center">
 
-| Plataforma | Link |
-|---|---|
-| GitHub | [@matheussilvacydevs](https://github.com/matheussilvacydevs) |
-| LinkedIn | [linkedin.com/in/devstudding](https://www.linkedin.com/in/devstudding/) |
-| E-mail | [matheussilva706@hotmail.com](mailto:matheussilva706@hotmail.com) |
-| WhatsApp | [Falar comigo](https://api.whatsapp.com/send?phone=5592993079490) |
+Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé? Vamos conversar.
 
-</div>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-devstudding-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-matheussilva706@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
+<a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
-<div align="center">
-
-### 💙 Obrigado por visitar meu perfil
+<br/><br/>
 
 > **“Build. Learn. Improve. Repeat.”**
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CAAFE,100:8B2CFF&height=100&section=footer" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CAAFE,100:8B2CFF&height=120&section=footer" width="100%" alt="Footer"/>
+<!-- Pac-Man: gerado diariamente pelo workflow .github/workflows/main.yml na branch "output" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg"/>
+  <img src="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo o gráfico de contribuições"/>
+</picture>
 
 </div>

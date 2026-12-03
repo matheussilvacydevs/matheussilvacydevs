@@ -49,7 +49,8 @@ spec:
   platforms:  [Linux, Docker, Kubernetes]
   cloud:      [AWS, Azure, GCP, Firebase]
   ci_cd:      [GitHub Actions, Jenkins]
-  languages:  [Bash, Python, Kotlin, Java, TypeScript]
+  languages:  [Bash, Python, Kotlin]
+  also:       [Java, TypeScript]
   principles:
     - automate-everything
     - infrastructure-as-code
@@ -76,7 +77,7 @@ spec:
 ### 🔄 Como eu levo código até produção
 
 ```mermaid
-flowchart LR
+flowchart TB
     DEV([💻 Código]) --> GIT[📦 Git / GitHub]
     GIT --> CI[🔁 CI<br/>GitHub Actions · Jenkins]
     CI -->|build + testes| IMG[🐳 Imagem Docker]
@@ -165,7 +166,7 @@ flowchart LR
 <br/>
 
 ```mermaid
-flowchart LR
+flowchart TB
     U([👤 Usuário]) --> A[📱 App Android<br/>Kotlin · Compose]
     A -->|Auth| FA[🔐 Firebase Auth]
     A -->|Dados| FS[(🗄️ Firestore)]
@@ -191,7 +192,6 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=matheussilvacydevs&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8B2CFF&fire=3CAAFE&currStreakLabel=3CAAFE&date_format=j%20M%5B%20Y%5D&locale=pt_BR" width="100%" alt="Sequência de contribuições"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matheussilvacydevs&bg_color=0D1117&color=C9D1D9&line=3CAAFE&point=8B2CFF&area=true&area_color=8B2CFF&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições"/>
 
 </div>
 
@@ -234,11 +234,11 @@ Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé? Vamos conver
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CAAFE,100:8B2CFF&height=100&section=footer" width="100%" alt=""/>
 
-<!-- Pac-Man: gerado diariamente pelo workflow .github/workflows/main.yml na branch "output" -->
+<!-- Pac-Man: gerado diariamente na conta DevzPlayer (repo celestia-publisher, branch pacman-graph) e publicado na branch "output" -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg"/>
-  <img src="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo o gráfico de contribuições"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph.svg"/>
+  <img src="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo o gráfico de contribuições"/>
 </picture>
 
 </div>

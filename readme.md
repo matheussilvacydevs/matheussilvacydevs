@@ -234,11 +234,11 @@ Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé? Vamos conver
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CAAFE,100:8B2CFF&height=100&section=footer" width="100%" alt=""/>
 
-<!-- Pac-Man: gerado diariamente pelo workflow .github/workflows/main.yml na branch "output" -->
+<!-- Pac-Man: gerado diariamente na conta DevzPlayer (repo celestia-publisher, branch pacman-graph) e publicado na branch "output" -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg"/>
-  <img src="https://raw.githubusercontent.com/matheussilvacydevs/matheussilvacydevs/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo o gráfico de contribuições"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph.svg"/>
+  <img src="https://raw.githubusercontent.com/DevzPlayer/celestia-publisher/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo o gráfico de contribuições"/>
 </picture>
 
 </div>

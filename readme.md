@@ -181,6 +181,20 @@ flowchart TB
 
 ---
 
+## 🚀 Outros projetos
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| 💬 [**ZapDesk**](https://github.com/matheussilvacydevs/zapdesk) · [demo](https://zapdesk-sigma.vercel.app) | CRM de atendimento multiagente via WhatsApp para provedores, com chatbot/URA e integração IXC e SGP | TypeScript · Node.js · Baileys |
+| ✦ [**Celestia**](https://github.com/matheussilvacydevs/celestia) | Biblioteca de WhatsApp Web em TypeScript/JavaScript, baseada na Baileys | TypeScript · Node.js |
+| 🎮 **Cartucho: A Guerra dos Consoles** | Jogo de estúdio de games com narradora, do HTML ao APK Android | HTML · JavaScript · Android |
+| 🌳 [**Amazônia Preserva**](https://github.com/matheussilvacydevs/amazonia-preserva) · [site](https://amazonia-preserva.vercel.app) | Site educativo com quiz solo e multiplayer em tempo real | Next.js · Supabase · PostgreSQL |
+| 🎨 [**PixAI API**](https://github.com/matheussilvacydevs/pixai-api) | API HTTP que automatiza geração de imagens, acompanha tarefas e baixa os resultados | Node.js · Chromium |
+| 🏢 [**Grupo Pool**](https://github.com/matheussilvacydevs/grupopool) · [site](https://grupopool.vercel.app) | Site institucional do Grupo Pool | Next.js · TypeScript |
+| 🏗️ **Vantech do Brasil** · [site](https://vantechdobrasil.com.br) | Site institucional de engenharia | Web |
+
+---
+
 ## 📊 GitHub
 
 <div align="center">

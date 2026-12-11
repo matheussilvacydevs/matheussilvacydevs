@@ -18,6 +18,7 @@
   <a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
   <a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://www.buymeacoffee.com/Arlecchino706"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"/></a>
   <a href="https://github.com/matheussilvacydevs/SocietyBots"><img src="https://img.shields.io/badge/Society%20Bots-8B2CFF?style=for-the-badge&logo=github&logoColor=white" alt="Society Bots"/></a>
 </p>
 
@@ -241,6 +242,7 @@ Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé? Vamos conver
 <a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-devstudding-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-matheussilva706@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
 <a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://www.buymeacoffee.com/Arlecchino706"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"/></a>
 
 <br/><br/>
 

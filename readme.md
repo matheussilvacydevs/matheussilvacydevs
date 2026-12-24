@@ -195,6 +195,7 @@ flowchart TB
 | 🎨 [**PixAI API**](https://github.com/matheussilvacydevs/pixai-api) | API HTTP que automatiza geração de imagens, acompanha tarefas e baixa os resultados | Node.js · Chromium |
 | 🏢 [**Grupo Pool**](https://github.com/matheussilvacydevs/grupopool) · [site](https://grupopool.vercel.app) | Site institucional do Grupo Pool | Next.js · TypeScript |
 | 🏗️ [**Vantech do Brasil**](https://github.com/DevzPlayer/vantech-do-brasil) · [site](https://www.vantechdobrasil.com.br) | Site de engenharia, com painel e chat ligado ao WhatsApp | Next.js · Supabase · Vercel |
+| 🕳️ [**Portfólio do buraco negro**](https://github.com/matheussilvacydevs/PORTIFOLIO) · [site](https://portifolio-cdevs.vercel.app) | Meus sites medidos ao vivo, em órbita de um buraco negro calculado raio a raio | Next.js · TypeScript · C |
 
 A lista completa está no [**portfólio**](https://matheussilvacydevs.github.io).
 

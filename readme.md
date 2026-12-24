@@ -15,6 +15,7 @@
 </a>
 
 <p>
+  <a href="https://matheussilvacydevs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-C79F73?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
   <a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
   <a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
@@ -186,13 +187,16 @@ flowchart TB
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| 🚌 [**Ônibus Manaus**](https://github.com/matheussilvacydevs/onibus-manaus) · [site](https://onibus-manaus.vercel.app) · [APK](https://github.com/matheussilvacydevs/onibus-manaus/releases/latest) | Ônibus de Manaus no mapa, com a hora de chegada em cada parada. Aplicativo Android e site | React Native · Next.js · Node.js · SQLite |
 | 💬 [**ZapDesk**](https://github.com/matheussilvacydevs/zapdesk) · [demo](https://zapdesk-sigma.vercel.app) | CRM de atendimento multiagente via WhatsApp para provedores, com chatbot/URA e integração IXC e SGP | TypeScript · Node.js · Baileys |
 | ✦ [**Celestia**](https://github.com/matheussilvacydevs/celestia) | Biblioteca de WhatsApp Web em TypeScript/JavaScript, baseada na Baileys | TypeScript · Node.js |
 | 🎮 **Cartucho: A Guerra dos Consoles** | Jogo de estúdio de games com narradora, do HTML ao APK Android | HTML · JavaScript · Android |
 | 🌳 [**Amazônia Preserva**](https://github.com/matheussilvacydevs/amazonia-preserva) · [site](https://amazonia-preserva.vercel.app) | Site educativo com quiz solo e multiplayer em tempo real | Next.js · Supabase · PostgreSQL |
 | 🎨 [**PixAI API**](https://github.com/matheussilvacydevs/pixai-api) | API HTTP que automatiza geração de imagens, acompanha tarefas e baixa os resultados | Node.js · Chromium |
 | 🏢 [**Grupo Pool**](https://github.com/matheussilvacydevs/grupopool) · [site](https://grupopool.vercel.app) | Site institucional do Grupo Pool | Next.js · TypeScript |
-| 🏗️ **Vantech do Brasil** · [site](https://vantechdobrasil.com.br) | Site institucional de engenharia | Web |
+| 🏗️ [**Vantech do Brasil**](https://github.com/DevzPlayer/vantech-do-brasil) · [site](https://www.vantechdobrasil.com.br) | Site de engenharia, com painel e chat ligado ao WhatsApp | Next.js · Supabase · Vercel |
+
+A lista completa está no [**portfólio**](https://matheussilvacydevs.github.io).
 
 ---
 
@@ -239,6 +243,7 @@ Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé? Vamos conver
 
 <br/>
 
+<a href="https://matheussilvacydevs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-C79F73?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
 <a href="https://www.linkedin.com/in/devstudding/"><img src="https://img.shields.io/badge/LinkedIn-devstudding-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:matheussilva706@hotmail.com"><img src="https://img.shields.io/badge/E--mail-matheussilva706@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
 <a href="https://api.whatsapp.com/send?phone=5592993079490"><img src="https://img.shields.io/badge/WhatsApp-Conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
